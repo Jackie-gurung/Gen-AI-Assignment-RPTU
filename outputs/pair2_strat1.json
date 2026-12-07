@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether machine-learning glacier mass balance models can generalise and transfer to unmonitored glaciers or sites",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A claims that an XGBoost-based regional model trained on many glaciers can generalise across glaciers and climatic settings and improve seasonal mass balance predictions for unmonitored glaciers. Paper B's miniML-MB is a site-specific, small-data model for annual point mass balance in the Swiss Alps and is explicitly described as unsuited for glacier-wide or unseen-site applications without further multi-site training. The apparent conflict arises from different model scopes and training designs: a multi-glacier regional seasonal model versus a minimal individual-site annual model. Thus the papers are not reporting directly opposing results for the same setup, but drawing different conclusions under different definitions and conditions of generalisation."
+}

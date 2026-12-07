@@ -1,0 +1,21 @@
+{
+  "pair_id": "jamyang-pair2",
+  "domain": "Earth science : glaciology (machine learning for glacier mass balance modelling)",
+  "paper_a": {
+    "title": "Machine learning improves seasonal mass balance prediction for unmonitored glaciers.",
+    "authors": "Kamilla Hauknes Sjursen, Jordi Bolibar, Marijn van der Meer, Liss Marie Andreassen, Julian Peter Biesheuvel, Thorben Dunse, Matthias Huss, Fabien Maussion, David R. Rounce, Brandon Tober",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.5194/tc-19-5801-2025"
+  },
+  "paper_b": {
+    "title": "A minimal machine-learning glacier mass balance model",
+    "authors": "Marijn van der Meer, Harry Zekollari, Matthias Huss, Jordi Bolibar, Kamilla Hauknes Sjursen, Daniel Farinotti",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.5194/tc-19-805-2025"
+  },
+  "conflicting_claim": "XGBoost-based machine-learning glacier mass balance models generalise beyond their training data and outperform temperature-index (degree-day) models.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Paper A, Abstract and Sect. 5. One multi-glacier XGBoost model (MBM) trained on about 4000 point measurements from 32 Norwegian glaciers, with 14 whole glaciers withheld for testing (Sect. 3.3.1). Sect. 5.1, Fig. 5: test RMSE 0.59 (winter) to 1.00 m w.e. (annual), bias -0.01 to +0.04 m w.e. Sects. 5.2.1-5.2.3, Figs. 6 and 8: MBM beats GloGEM, OGGM and PyGEM on seasonal point and glacier-wide balance (RMSE reduced by up to 46 % in winter, 25 % in summer), but GloGEM and OGGM are slightly better on annual point balance (RMSE 0.91 and 0.93 vs 0.97 m w.e.). Table 2 and Sect. 6.1.2: the comparison models are calibrated per glacier on 2000-2019 geodetic balance only, so the test glaciers are not independent for them. Sect. 6.2.3: MBM is designed for interpolation, not extrapolation.",
+  "evidence_b": "Paper B, Abstract and Sects. 3-7. One XGBoost model per stake (28 sites on 13 Swiss glaciers, at most 60 annual values each) using only two predictors (mean May-August temperature, October-February precipitation). Sect. 3.3: five-fold cross-testing with random year splits within the same site, so it tests prediction at already monitored sites. Sect. 5.2, Fig. 6: adding predictors (up to 24 monthly) does not help (median MAE about 0.4 m w.e. with two predictors vs 0.6-0.8 for other setups). Sect. 5.3, Fig. 7 (baseline in Sect. 4.2, calibrated per site and year on in situ winter and annual balance): MAE 0.417 vs 0.541 m w.e., RMSE 0.604 vs 0.687, similar correlation (0.72 vs 0.73), better at 22 of 28 sites. Sect. 5.4, Fig. 9: for 2022, outside the training range, the degree-day model is closer at all sites. Sects. 1, 6.4 and 7: multi-site training is hindered where sites are few, and the model is unsuited for unseen sites.",
+  "explanation": "Both papers use XGBoost against degree-day baselines, but generalisation and sparse data mean different things in each, so the headline claims are not directly contradictory. Paper A tests spatial transfer: one model trained on 32 glaciers is scored on 14 withheld glaciers, mainly on seasonal balance, against large-scale models calibrated only on decadal geodetic data. Paper B tests temporal prediction at monitored sites: one model per stake, scored on randomly held-out years, with tiny per-site samples that favour two predictors, against a degree-day model calibrated on the same site's seasonal and annual data. They also differ in sample size (about 4000 points vs at most 60 per site), predictors (11 features vs 2), target (seasonal vs annual) and region (Norway vs Swiss Alps). So Paper B's finding that extra predictors do not help does not contradict Paper A's richer feature set, and Paper B's statement that its model cannot serve unseen sites is a limit it says needs multi-site training, which is what Paper A does. Where both address the same issue they agree that tree-based models cannot extrapolate beyond training conditions, and Paper A cites Paper B for this. Neither paper tests the other's condition."
+}

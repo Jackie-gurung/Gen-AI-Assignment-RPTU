@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether machine-learning glacier mass-balance models can generalize from sparse observations to unmonitored glaciers or sites and thus be suitable for regional-scale prediction.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A presents a multi-glacier regional model trained across 32 Norwegian glaciers and evaluated on independent glaciers, concluding that ML can transfer information to unmonitored glaciers and improve seasonal mass-balance predictions. Paper B presents a deliberately minimal, site-specific model trained separately at individual Swiss stake locations and concludes that this model is suited for local gap filling within the training range but not for unseen sites or glacier-wide application. The apparent disagreement arises mainly from different model scopes, training populations, and intended applications rather than from directly contradictory tests of the same setup. Thus Paper A supports cross-glacier generalization for a multi-site ML framework, while Paper B cautions that a minimal single-site framework does not provide such transferability."
+}

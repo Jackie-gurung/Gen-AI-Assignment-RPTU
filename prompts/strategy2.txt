@@ -1,0 +1,17 @@
+You are an expert scientific reviewer. Below are texts from two research papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+ 
+Identify the main claim on which the two papers disagree, classify the kind of disagreement, and explain it.
+ 
+Allowed values for "conflict_type" (use exactly one, spelled exactly as shown):
+<<TYPE_DEFINITIONS>>
+ 
+Return ONLY a JSON object with exactly these three keys, and no other text, no markdown:
+- "conflicting_claim": a string stating the main claim the papers disagree on
+- "conflict_type": a string, one of the allowed values above
+- "explanation": a string of two to four sentences explaining the disagreement
+ 
+PAPER A:
+<<PAPER_A>>
+ 
+PAPER B:
+<<PAPER_B>>

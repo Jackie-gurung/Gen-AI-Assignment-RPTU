@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether stand-alone deep learning LSTM rainfall–runoff models are reliable for predicting extreme events and extrapolating beyond their training data.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A concludes that LSTM models remain relatively accurate for extreme and out-of-sample events and outperform conceptual and process-based benchmarks, rejecting the concern that data-driven models are unreliable in extrapolation. Paper B concludes that a stand-alone LSTM cannot predict discharge above a theoretical limit, shows unrealistic concave runoff responses under extreme design precipitation, and is less robust than a hybrid model. The disagreement arises mainly because the studies use different experimental setups: Paper A evaluates observed extreme events across many basins against conventional benchmarks, whereas Paper B uses synthetic design precipitation events in Swiss catchments and compares a stand-alone LSTM with a hybrid mass-conserving model. These different data, forcing scenarios, and benchmarks lead to opposing conclusions about LSTM extrapolation reliability."
+}

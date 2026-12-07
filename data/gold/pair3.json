@@ -1,0 +1,21 @@
+{
+  "pair_id": "jamyang-pair3",
+  "domain": "Earth Science : cryospheric natural hazards (glacier lake outburst floods)",
+  "paper_a": {
+    "title": "Hazard from Himalayan glacier lake outburst floods.",
+    "authors": "Georg Veh, Oliver Korup, and Ariane Walz",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1073/pnas.1914898117"
+  },
+  "paper_b": {
+    "title": "High frequency of moraine-dammed lake outburst floods driven by global warming",
+    "authors": "Taigang Zhang, Weicai Wang, Ioannis Kougkoulos, Simon J. Cook, Sihan Li, Pablo Iribarren-Anacona, C. Scott Watson, Baosheng An , Tandong Yao ",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1038/s41467-025-67650-3"
+  },
+  "conflicting_claim": "The frequency of moraine-dammed glacial lake outburst floods has remained unchanged in recent decades, so a constant annual rate can be assumed when estimating hazard.",
+  "conflict_type": "outdated_information",
+  "evidence_a": "Paper A (PNAS, published December 2019; no numbered sections, so cited by heading). Introduction and Methods (Estimating GLOF Return Periods): the occurrence rate comes from a Landsat-based inventory of 38 Himalayan GLOFs in 1988-2017 (about 1.3 per yr overall, 0.03-0.71 per yr by subregion), which the paper states was unchanged, so constant Poisson rates are assumed. Results, Fig. 3: with these rates, the 100-yr peak discharge is about 15,600 m3/s. Discussion: rapid lake growth alone is an unsuitable predictor of GLOF activity, and whether outbursts will become more frequent with warming remains an open question. Methods: a doubling of the rate would halve the return periods, so the estimates depend directly on the assumed rate.",
+  "evidence_b": "Paper B (Nature Communications, December 2025). Results, Fig. 1: a revised global inventory of 609 moraine-dammed GLOFs (1900-2020), built from the 463 events in the latest earlier version (v4.0) plus 178 documented and 88 newly detected events, minus 120 excluded (Methods, Tracking moraine-dammed GLOFs); it is 32 % larger than the 2024 version and 285 % larger than the first 2018 inventory. Reported frequency rose from 5.2 per yr (1981-1990) to 15.2 per yr (2011-2020). Introduction and Discussion, Regional patterns: earlier inventories, including the Himalayan study (Veh et al. 2019) that Paper A relies on, showed stagnation or decline, which Paper B attributes to misclassified events, mixed lake types and underreporting. Fig. 4: since 1981 frequency increased in the Third Pole (Central Asia and South Asia West/East), Low Latitudes, Svalbard and Southern Andes (P < 0.05). Fig. 3a: frequency follows global temperature with a lag of about 20 years.",
+  "explanation": "Paper A's hazard estimates rest on a premise it inherits from a 2019 study: that the Himalayan GLOF rate was unchanged over 1988-2017. It therefore fixes a constant annual rate when computing return periods, while calling future change an open question. Paper B, published six years later with data to 2020, rebuilds the inventory (609 events, up from 463 in the version it starts from) and reports a marked rise in reported GLOFs since the 1980s, lagging warming by about 20 years. It explains the earlier stable-frequency findings as artefacts of misclassified events, mixed lake types and underreporting in older inventories. On this reading, Paper A's rate input and its stationarity premise are outdated, and its return periods would shorten if the rate were raised. Limits: Paper B's text reports the Third Pole as one region rather than a Himalaya-only trend, and its counts are reported events (a lower bound). Paper A's lake-size-based flood magnitudes are not shown to be outdated."
+}

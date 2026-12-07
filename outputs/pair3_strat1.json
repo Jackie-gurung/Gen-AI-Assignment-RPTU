@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether recent increases in moraine-dammed glacial lake outburst flood frequency are driven by global warming and constitute a rising hazard",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper B reports a marked post-1980s acceleration in global GLOF frequency and links it to global warming with a lagged response. Paper A estimates regional Himalayan GLOF hazard from current lake abundance and historical outburst rates, emphasizing a contemporary hotspot in the Eastern Himalayas and only possible future increases in some regions. The apparent disagreement arises partly because the papers address different scopes and quantities: global event-frequency trends versus regional hazard/return-period estimates."
+}

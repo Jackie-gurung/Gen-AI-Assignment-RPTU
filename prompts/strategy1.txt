@@ -1,0 +1,30 @@
+You are an expert scientific reviewer. Below are texts from two research papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+ 
+Identify the main claim on which the two papers disagree, classify the kind of disagreement, and explain it.
+ 
+Allowed values for "conflict_type" (use exactly one, spelled exactly as shown):
+<<TYPE_DEFINITIONS>>
+ 
+Return ONLY a JSON object with exactly these three keys, and no other text, no markdown:
+- "conflicting_claim": a string stating the main claim the papers disagree on
+- "conflict_type": a string, one of the allowed values above
+- "explanation": a string of two to four sentences explaining the disagreement
+ 
+Here is a worked example (fictional, for illustration only).
+ 
+EXAMPLE PAPER A:
+In a randomized trial of 400 students, a daily 20-minute peer-tutoring program raised mathematics scores by 0.62 standard deviations.
+ 
+EXAMPLE PAPER B:
+In a randomized trial of 2,000 students, a comparable peer-tutoring program raised mathematics scores by 0.08 standard deviations.
+ 
+EXAMPLE OUTPUT:
+{"conflicting_claim": "How large the effect of peer tutoring on mathematics scores is", "conflict_type": "effect_size_disagreement", "explanation": "Both papers find that peer tutoring improves mathematics scores, so the direction of the effect agrees. They differ strongly in magnitude, with 0.62 versus 0.08 standard deviations. The much larger sample in Paper B suggests the earlier estimate may have been inflated, although differences in program design could also contribute."}
+ 
+Now do the same for the real papers below.
+ 
+PAPER A:
+<<PAPER_A>>
+ 
+PAPER B:
+<<PAPER_B>>

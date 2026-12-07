@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether moraine-dammed glacier lake outburst flood activity is best characterized as a clear, globally accelerating, warming-driven increase in frequency, versus a contemporary regional hazard hotspot estimated from recent outburst rates and lake abundance.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A estimates average GLOF return periods and peak discharges for the Himalayas using recent outburst rates and present lake distributions, emphasizing a contemporary hotspot in the Eastern Himalayas and only conditional future increases. Paper B analyzes a global inventory of moraine-dammed GLOFs from 1900–2020 and concludes that reported frequency accelerated markedly after the 1980s and tracks global temperature with a lag. The apparent disagreement largely reflects different geographic and temporal scopes and different metrics—regional probabilistic hazard versus global reported frequency trend—rather than directly opposing findings for the same defined question."
+}
